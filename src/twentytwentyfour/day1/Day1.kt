@@ -6,7 +6,7 @@ import kotlin.math.abs
 
 class Day1 {
     fun run() {
-        val input = readFile("day1.txt", 2024)
+        val input = readFile("twentytwentyfive.day1.txt", 2024)
         val lists = getSortedLists(input)
         getDistancesSum(lists).p()
         getTotalSimilarityScore(lists).p()
