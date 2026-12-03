@@ -1,7 +1,7 @@
 package twentytwentysix
 
-import twentytwentysix.day01.Day01
+import twentytwentysix.day02.Day02
 
 fun main() {
-    Day01().runPartTwo()
+    Day02().runPartTwo()
 }
