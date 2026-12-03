@@ -6,6 +6,7 @@ import readFile
 
 class Day02 {
     private val colours = "roygbv"
+    private val input = readFile("day02.txt", 2026).single()
 
     fun Char.distanceTo(other: Char): Int {
         val i = colours.indexOf(this)
@@ -19,12 +20,10 @@ class Day02 {
     fun String.sortColours() = this.toCharArray().toList().sortedBy { "rvbgyo".indexOf(it) }.joinToString("")
 
     fun runPartOne() {
-        val input = readFile("day02.txt", 2026).single()
         input.getDistancesSum().p()
     }
 
     fun runPartTwo() {
-        val input = readFile("day02.txt", 2026).single()
         input.sortColours().getDistancesSum().p()
     }
 }
